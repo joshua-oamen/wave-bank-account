@@ -54,7 +54,7 @@ always agree.
 ## Tests
 
 ```bash
-python -m unittest discover tests
+Python -m unittest test_wave_bank_account
 ```
 
 ## What I learned
